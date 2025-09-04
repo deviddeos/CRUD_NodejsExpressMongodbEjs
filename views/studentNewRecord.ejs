@@ -1,0 +1,45 @@
+<%- include('./base/header.ejs') %>
+
+<div class="container my-5">
+
+    <!-- Page Heading -->
+    <div class="alert alert-primary text-center py-3 shadow-sm">
+        <h3 class="mb-0 fw-bold">Add New Student</h3>
+    </div>
+
+    <!-- Form Card -->
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+            <div class="card shadow-lg p-4 mb-5 rounded">
+                <form action="/newRecord" method="post">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Name</label>
+                        <input type="text" name="name" class="form-control" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Email</label>
+                        <input type="email" name="email" class="form-control" placeholder="Enter your email address" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">City</label>
+                        <input type="text" name="city" class="form-control" placeholder="Enter your city" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Contact Number</label>
+                        <input type="text" name="contact" class="form-control" placeholder="Enter your contact number" required>
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<%- include('./base/footer.ejs') %>
